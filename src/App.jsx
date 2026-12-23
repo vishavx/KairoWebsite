@@ -26,7 +26,7 @@ function Navbar() {
           className="nav-cta"
         >Get Access</a> */}
         <span className="nav-cta">
-          ⭕ OOO Back on Sunday
+          ⭕ Out Of Office
         </span>
       </div>
     </motion.nav>
