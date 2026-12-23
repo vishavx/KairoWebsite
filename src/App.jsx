@@ -19,12 +19,15 @@ function Navbar() {
       <div className="nav-links">
         <a href="#about">Philosophy</a>
         <a href="#pricing">Pricing</a>
-        <a
+        {/* <a
           href="https://api.whatsapp.com/send/?phone=7009580010&text=Hey&type=phone_number&app_absent=0"
           target="_blank"
           rel="noreferrer"
           className="nav-cta"
-        >Get Access</a>
+        >Get Access</a> */}
+        <span className="nav-cta">
+          Server bills pending 😅
+        </span>
       </div>
     </motion.nav>
   );
@@ -130,18 +133,21 @@ function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.3, ease: [0.16, 1, 0.3, 1] }}
         >
-          <a
+          {/* <a
             href="https://api.whatsapp.com/send/?phone=7009580010&text=Hey&type=phone_number&app_absent=0"
             target="_blank"
             rel="noreferrer"
             className="btn-ghost"
           >
             Start Your Journey
-          </a>
+          </a> */}
+          <div className="btn-ghost" style={{ cursor: 'default' }}>
+            Currently negotiating with my server bills ☕
+          </div>
         </motion.div>
       </div>
 
-      {/* Scroll Cue */}
+      {/* Scroll Cue
       <motion.div
         className="scroll-cue"
         initial={{ opacity: 0 }}
@@ -150,7 +156,7 @@ function Hero() {
       >
         <div className="scroll-pill"><div className="scroll-dot" /></div>
         <span>Scroll</span>
-      </motion.div>
+      </motion.div> */}
     </section>
   );
 }
