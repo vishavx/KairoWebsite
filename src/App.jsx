@@ -26,7 +26,7 @@ function Navbar() {
           className="nav-cta"
         >Get Access</a> */}
         <span className="nav-cta">
-          Server bills pending 😅
+          ⭕ OOO Back on Sunday
         </span>
       </div>
     </motion.nav>
@@ -141,9 +141,6 @@ function Hero() {
           >
             Start Your Journey
           </a> */}
-          <div className="btn-ghost" style={{ cursor: 'default' }}>
-            Currently negotiating with my server bills ☕
-          </div>
         </motion.div>
       </div>
 
